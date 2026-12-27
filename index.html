@@ -21,6 +21,11 @@ button{font:700 16px Figtree,system-ui,sans-serif;min-height:48px;border:0;borde
 #tools{position:fixed;right:12px;top:calc(10px + var(--st));display:flex;gap:8px;z-index:8}#tools button{min-height:44px;padding:8px 13px;font-size:14px;background:#0c1417b8}
 #hud{position:fixed;left:12px;top:calc(10px + var(--st));z-index:3;pointer-events:none;max-width:62vw;text-shadow:0 1px 5px #000,0 0 2px #000}#obj{font-weight:700;font-size:16px}#sub{font-size:15px;color:#ffd9a0;font-weight:700}#hearts{font-size:20px;color:#ff6a55;letter-spacing:2px;line-height:1.2}
 #score{position:fixed;left:0;right:0;top:calc(62px + var(--st));text-align:center;font:400 34px Marcellus,serif;z-index:3;pointer-events:none;text-shadow:0 2px 10px #000}#note{position:fixed;left:16px;right:16px;top:24%;text-align:center;font:400 26px Marcellus,serif;z-index:3;pointer-events:none;text-shadow:0 2px 12px #000,0 0 3px #000}
+#prog{margin-top:7px;font-size:13px;font-weight:700;width:min(210px,46vw)}.xp,.dare{display:grid;align-items:center;gap:8px;font-size:14px}.xp{grid-template-columns:auto 1fr auto;margin-top:12px}.xp i,.dare i{height:9px;border-radius:5px;background:#ffffff26;overflow:hidden;display:block}.xp u,.dare u{display:block;height:100%;border-radius:5px;background:#ffc65a;transition:width 1.1s cubic-bezier(.2,.8,.2,1)}.dare{grid-template-columns:1fr 70px 40px;margin-top:7px}.dare u{background:#8fd6c9}#prog .xp{margin:0;font-size:13px;gap:6px}#prog .xp span{display:none}#prog .next{color:#bfe6dd;margin-top:3px;font-weight:700}
+.lans{margin-top:14px;padding:12px;border-radius:12px;background:#ffffff12;text-align:center}.lans p{margin:0 0 8px}.lans div{display:flex;justify-content:center;gap:12px}.lans button{background:#ffffff14;padding:8px 14px}.lans button:not(.alt) svg{display:block;animation:sway 2.4s ease-in-out infinite;transform-origin:50% 0}.lans button:nth-child(2) svg{animation-delay:-.8s}.lans button:nth-child(3) svg{animation-delay:-1.6s}.lans .won{display:block;animation:popin .45s cubic-bezier(.2,1.6,.4,1)}.won b{display:block;font-size:20px;color:#ffd98a}.won small{color:var(--dim)}.lans .alt{margin-top:10px}
+.moths{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:8px;margin-top:12px;text-align:center;font-size:14px}.moths div{background:#ffffff10;border-radius:10px;padding:10px 4px}.moths small{display:block;color:var(--dim)}
+.stars.big{font-size:42px}.stars.big span{display:inline-block;animation:popin .45s backwards cubic-bezier(.2,1.8,.4,1)}@keyframes popin{from{transform:scale(0)}}@keyframes sway{50%{transform:rotate(9deg)}0%,100%{transform:rotate(-9deg)}}@keyframes bump{from{transform:scale(1.35)}}#score.bump{animation:bump .28s ease-out}
+#lab::after{content:'';position:fixed;inset:0;opacity:0;transition:opacity .4s;box-shadow:inset 0 0 90px 12px #ffb23c99}.glow #lab::after{opacity:1}.glow #score{color:#ffd45e}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 #map{position:fixed;left:14px;bottom:calc(16px + var(--sb));width:132px;height:132px;border-radius:50%;z-index:3;pointer-events:none;border:2px solid #ffffff44}
 #lab div,#lab button{position:absolute;left:0;top:0;will-change:transform;white-space:nowrap;pointer-events:none;font-weight:700;font-size:15px;text-shadow:0 1px 5px #000,0 0 2px #000;text-align:center}#lab{position:fixed;inset:0;z-index:2;pointer-events:none;overflow:hidden}#lab button.st{pointer-events:auto;background:none;width:64px;height:64px;border-radius:50%;padding:0;font-size:16px}
 .seq{display:inline-flex;gap:5px;background:#0a1012d9;border-radius:99px;padding:6px 9px}.seq svg{width:20px;height:20px;display:block}
@@ -29,17 +34,17 @@ button{font:700 16px Figtree,system-ui,sans-serif;min-height:48px;border:0;borde
 #bells{position:fixed;left:0;right:0;bottom:calc(26px + var(--sb));display:none;justify-content:center;gap:min(16px,3vw);z-index:4}#bells button{width:min(78px,21vw);height:min(78px,21vw);min-height:0;border-radius:50%;padding:0;background:radial-gradient(circle at 35% 28%,#e8c27a,#9a6a24 70%,#5a3a10);box-shadow:0 5px 14px #000a;display:grid;place-items:center}#bells svg{width:46%;height:46%}#bells.jam button{filter:grayscale(1) brightness(.6)}
 #fade{position:fixed;inset:0;background:#05080a;z-index:5;pointer-events:none;transition:opacity .5s;display:grid;place-items:center;font:400 24px Marcellus,serif}
 .touch #pad.on{display:flex}.touch #map{bottom:auto;left:auto;right:14px;top:calc(64px + var(--st));width:96px;height:96px}.touch #use{bottom:calc(120px + var(--sb))}
-@media(max-width:600px){#hud{max-width:calc(100vw - 196px)}.card{padding:16px}.row button{flex:1 1 auto}h2{font-size:27px}}
+@media(max-width:600px){#score{top:calc(112px + var(--st))}#hud{max-width:calc(100vw - 196px)}.card{padding:16px}.row button{flex:1 1 auto}h2{font-size:27px}}
 @media(max-height:480px){#ui{padding-top:12px;padding-bottom:10px}#ui.title{padding-bottom:14px}#ui.title p{margin:4px 0}h1{font-size:42px}.wide{margin-top:44px}#note{top:18%}#score{top:12px}.touch #use{bottom:16px}}
 </style>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 </head><body>
 <canvas id="gl" aria-label="Game world"></canvas><div id="lab"></div>
-<div id="hud"><div id="hearts"></div><div id="obj"></div><div id="sub"></div></div><div id="score"></div><div id="note"></div>
+<div id="hud"><div id="hearts"></div><div id="obj"></div><div id="sub"></div><div id="prog" hidden></div></div><div id="score"></div><div id="note"></div>
 <canvas id="map" width="264" height="264" hidden></canvas><div id="joy"><i></i></div>
 <button id="use" hidden></button><div id="pad"><button id="bJump">Jump</button></div><div id="bells"></div>
 <div id="tools"><button id="pause" hidden>Pause</button><button id="mute">Sound on</button></div>
 <div id="fade"><span id="load">Building Mothlight…</span></div><div id="ui" aria-live="polite"></div>
 <script>addEventListener('error',e=>{const l=document.getElementById('load');if(l&&!window.READY)l.innerHTML='The 3D version couldn’t start on this browser. <a style="color:#ffd9a0" href="classic/">Play the 2D version</a>'},true)</script>
-<script type="module" src="game.js"></script>
+<script type="module" src="game.js?v=3"></script>
 </body></html>

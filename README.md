@@ -13,4 +13,4 @@ The first, flat version is still here: https://jackwhettingsteel.github.io/mothl
 
 ## Under the bonnet
 
-Built with [three.js](https://threejs.org), which loads from a CDN. There is no build step, and every model, texture and sound is made in code. `kit.js` has the materials, people and buildings; `game.js` has the world and lessons. To run it locally, serve the folder with any static web server.
+Built with [three.js](https://threejs.org), which loads from a CDN. There is no build step. The people, surfaces, skies and some props are scanned art, listed in [CREDITS.md](CREDITS.md); the buildings, trees, creatures and sounds are made in code. `real.js` loads the scanned art and animates the people, `kit.js` has materials and buildings, `game.js` has the world and lessons, and `fun.js` has levels, dares, lanterns and the moth book. To run it locally, serve the folder with any static web server.
