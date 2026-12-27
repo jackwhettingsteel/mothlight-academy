@@ -1,7 +1,7 @@
-// Mothlight 3D: materials, scenery and props. Scanned art is loaded by real.js; the rest is made in code.
+// Rossmead 3D: materials, scenery and props. Scanned art is loaded by real.js; the rest is made in code.
 import * as THREE from 'three';
 import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
-import {RL,scan,realPerson} from './real.js?v=3';
+import {RL,scan,realPerson} from './real.js?v=4';
 export const low=matchMedia('(pointer:coarse)').matches||Math.min(innerWidth,innerHeight)<500;
 export const TAU=Math.PI*2,R=(a,b)=>a+Math.random()*(b-a),RI=(a,b)=>Math.floor(R(a,b+1)),pick=a=>a[RI(0,a.length-1)],clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),lerp=(a,b,t)=>a+(b-a)*t,ss=(a,b,v)=>{v=clamp((v-a)/(b-a),0,1);return v*v*(3-2*v)};
 let seed=7;export const sr=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
